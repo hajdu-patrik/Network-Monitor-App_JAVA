@@ -27,7 +27,7 @@ dependencies {
     implementation("jakarta.persistence:jakarta.persistence-api:3.2.0")
     
     // Hibernate Core (JPA implementáció)
-    implementation("org.hibernate.orm:hibernate-core:7.4.9.Final")
+    implementation("org.hibernate.orm:hibernate-core:7.4.17.Final")
 
     // MySQL Connector/J for database connectivity
     implementation(libs.mssql.jdbc)

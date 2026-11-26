@@ -2,11 +2,11 @@
 # https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
 
 [versions]
-guava = "33.7.1-jre"
+guava = "33.8.0-jre"
 junit-jupiter = "6.1.3"
 pcap4j = "1.8.2"
-mssql = "13.6.0.jre11"
-slf4j = "2.0.19"
+mssql = "13.6.3.jre11"
+slf4j = "2.0.20"
 
 [libraries]
 guava = { module = "com.google.guava:guava", version.ref = "guava" }
