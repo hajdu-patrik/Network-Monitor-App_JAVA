@@ -1,5 +1,7 @@
 package networkmonitor.gui;
 
+import java.io.Serial;
+
 import java.awt.*;
 import java.awt.event.ActionListener;
 import javax.swing.*;
@@ -16,7 +18,10 @@ import networkmonitor.model.PacketInfo;
  * Panel for Packet Monitoring mode.
  * Displays captured network packets in a scrollable table with control options.
  */
-public class PacketMonitorPanel extends JPanel {
+public final class PacketMonitorPanel extends JPanel {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
     // UI Components
     private JTable packetTable;
     private DefaultTableModel tableModel;
@@ -244,7 +249,10 @@ public class PacketMonitorPanel extends JPanel {
     /**
      * Custom Cell Renderer to handle row coloring based on Protocol.
      */
-    private static class PacketTableCellRenderer extends DefaultTableCellRenderer {
+    private static final class PacketTableCellRenderer extends DefaultTableCellRenderer {
+        @Serial
+        private static final long serialVersionUID = 1L;
+
         private static final Color COLOR_TCP_BG = new Color(225, 240, 255);
         private static final Color COLOR_TCP_FG = Color.BLACK;
         private static final Color COLOR_UDP_BG = new Color(255, 255, 225);

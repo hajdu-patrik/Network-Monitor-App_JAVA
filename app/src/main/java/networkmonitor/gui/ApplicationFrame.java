@@ -1,5 +1,7 @@
 package networkmonitor.gui;
 
+import java.io.Serial;
+
 import java.awt.*;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
@@ -13,7 +15,10 @@ import java.util.logging.Logger;
  * The main application window for the Network Monitor.
  * Manages navigation between the Menu, Monitor, and IDS views using CardLayout.
  */
-public class ApplicationFrame extends JFrame {
+public final class ApplicationFrame extends JFrame {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
     // Logger for debugging and information
     private static final Logger LOGGER = Logger.getLogger(ApplicationFrame.class.getName());
 
@@ -135,7 +140,10 @@ public class ApplicationFrame extends JFrame {
      * A custom styled button class for the dark theme.
      * Supports custom colors and padding adjustments.
      */
-    public static class FlatButton extends JButton {
+    public static final class FlatButton extends JButton {
+        @Serial
+        private static final long serialVersionUID = 1L;
+
         // Size offsets for padding
         private final int widthPadding;
         private final int heightPadding;

@@ -1,5 +1,7 @@
 package networkmonitor.gui;
 
+import java.io.Serial;
+
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.GridBagConstraints;
@@ -17,7 +19,10 @@ import networkmonitor.gui.ApplicationFrame.FlatButton;
  * The main menu panel containing navigation buttons to different modes.
  * Styled with a dark theme and purple accents.
  */
-public class MainMenuPanel extends JPanel {
+public final class MainMenuPanel extends JPanel {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
     /**
      * Constructs the main menu panel.
      * @param packetListener Action to perform when Packet Monitoring is clicked.
